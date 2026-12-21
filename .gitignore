@@ -1,0 +1,18 @@
+
+# Environment variables
+.env
+.env.*
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+
+# Dependencies
+node_modules/
