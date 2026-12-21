@@ -4,21 +4,176 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>YouTube Clone</title>
+
+    <title>StreamX - Video Platform</title>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header>
-        <h2>YouTube Clone</h2>
-        <input type="text" placeholder="Search videos">
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon">▶</span>
+            <h2>StreamX</h2>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput"
+                   placeholder="Search videos...">
+            <button id="searchBtn">⌕</button>
+        </div>
+
+        <div class="profile">
+            <button class="create-btn">+ Create</button>
+            <div class="avatar">P</div>
+        </div>
+
     </header>
 
-    <main>
-        <h1>Explore Videos</h1>
-        <p>Welcome to my YouTube-inspired website.</p>
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <a href="#" class="active">⌂ Home</a>
+        <a href="#">▶ Shorts</a>
+        <a href="#">▣ Subscriptions</a>
+
+        <hr>
+
+        <h3>You</h3>
+
+        <a href="#">◷ History</a>
+        <a href="#">▣ Playlists</a>
+        <a href="#">♡ Liked Videos</a>
+        <a href="#">⏬ Downloads</a>
+
+        <hr>
+
+        <h3>Explore</h3>
+
+        <a href="#">♬ Music</a>
+        <a href="#">🎮 Gaming</a>
+        <a href="#">🏆 Sports</a>
+        <a href="#">📚 Learning</a>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- CATEGORY FILTERS -->
+        <section class="categories">
+
+            <button class="category active">All</button>
+            <button class="category">Music</button>
+            <button class="category">Gaming</button>
+            <button class="category">Coding</button>
+            <button class="category">Technology</button>
+            <button class="category">Education</button>
+            <button class="category">News</button>
+
+        </section>
+
+        <!-- VIDEO SECTION -->
+        <section class="video-grid" id="videoGrid">
+
+            <article class="video-card" data-category="Coding">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700"
+                     alt="Coding video thumbnail">
+
+                <div class="video-info">
+                    <div class="channel-avatar">C</div>
+
+                    <div>
+                        <h3>Learn Web Development From Zero</h3>
+                        <p>Code Academy</p>
+                        <p>120K views · 2 days ago</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="video-card" data-category="Technology">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700"
+                     alt="Technology thumbnail">
+
+                <div class="video-info">
+                    <div class="channel-avatar">T</div>
+
+                    <div>
+                        <h3>Latest Technology Explained</h3>
+                        <p>Tech World</p>
+                        <p>85K views · 1 day ago</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="video-card" data-category="Music">
+                <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=700"
+                     alt="Music thumbnail">
+
+                <div class="video-info">
+                    <div class="channel-avatar">M</div>
+
+                    <div>
+                        <h3>Relaxing Music For Study</h3>
+                        <p>Music Studio</p>
+                        <p>250K views · 5 days ago</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="video-card" data-category="Gaming">
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=700"
+                     alt="Gaming thumbnail">
+
+                <div class="video-info">
+                    <div class="channel-avatar">G</div>
+
+                    <div>
+                        <h3>Ultimate Gaming Experience</h3>
+                        <p>Game Zone</p>
+                        <p>95K views · 3 days ago</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="video-card" data-category="Education">
+                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=700"
+                     alt="Education thumbnail">
+
+                <div class="video-info">
+                    <div class="channel-avatar">E</div>
+
+                    <div>
+                        <h3>How To Study Smarter</h3>
+                        <p>Study Hub</p>
+                        <p>45K views · 4 days ago</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="video-card" data-category="Technology">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=700"
+                     alt="Digital world thumbnail">
+
+                <div class="video-info">
+                    <div class="channel-avatar">D</div>
+
+                    <div>
+                        <h3>Future Of Artificial Intelligence</h3>
+                        <p>Digital World</p>
+                        <p>180K views · 6 days ago</p>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
     </main>
 
     <script src="js/script.js"></script>
+
 </body>
 </html>
+
