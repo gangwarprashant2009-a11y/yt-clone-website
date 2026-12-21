@@ -45,4 +45,4 @@ youtube-clone/
 
 ## Author
 
-Your Name
+Prashant Gnagwar
